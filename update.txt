@@ -1,0 +1,3 @@
+version=8
+name=8.0
+sha256=ef90264852bf0fc621733c70dbb91c190c6eba8ca304d361f316d16cece25a7d

@@ -1,0 +1,4 @@
+*.apk binary
+*.bin binary
+*.png binary
+update.txt text eol=lf
